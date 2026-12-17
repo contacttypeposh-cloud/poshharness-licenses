@@ -1,7 +1,5 @@
 {
-  "issued": "2026-12-17T16:40:00.498Z",
-  "revoked": [
-    "DD56A6FD"
-  ],
-  "sig": "SXVnngr_0ZEYy2Gh7UOw9ITD_gISS28uKPiGI5UsxFFIxeIvoO7K_YKH_dwHeytpqt4TAf6Jc0sTDPEsI1t0AA"
+  "issued": "2026-12-17T16:44:10.459Z",
+  "revoked": [],
+  "sig": "PhIAuvcBKBqjNTZ9nkCZlFtC6orj9UfvVY9eQm3FCuuwEbVXydNhd-q0O02MGxg92Vh3RlLXN4Jcw3ooFOyMDg"
 }
