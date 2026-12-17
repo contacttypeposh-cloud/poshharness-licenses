@@ -1,7 +1,5 @@
 {
-  "issued": "2026-12-17T16:44:27.889Z",
-  "revoked": [
-    "AB5178F5"
-  ],
-  "sig": "2RcMe-3oWq0-uT_GyAIy0-Q24tl1hbIUVVonjOry6d7fOOWbE6rSgylC0X9-AMoSsDq0PWun0WZotbESnWyGDw"
+  "issued": "2026-12-17T16:50:51.354Z",
+  "revoked": [],
+  "sig": "fcPo5eWXBIt-81qgY5Px-V_7ejQHp5ShPh_WQ1e-I0OodepWFW39jNuHScJfGkugKqSDUhSDVV0ikeAfNd8ACA"
 }
