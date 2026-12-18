@@ -1,5 +1,5 @@
 {
-  "issued": "2026-12-18T18:18:35.317Z",
+  "issued": "2026-12-18T18:19:11.342Z",
   "revoked": [
     "12FC7FA1",
     "1C910A8D",
@@ -8,8 +8,7 @@
     "60999508",
     "AB5178F5",
     "CB8C9073",
-    "DD56A6FD",
-    "EA824FBD"
+    "DD56A6FD"
   ],
-  "sig": "7mZGkcBzlDDhmp1izH0Ijc8fXEvW3ZSoFK5l-tJfC66TSG8j3iIOgpPj15SmeHYwHWBhR8Lj3-eLB22qWzUoDQ"
+  "sig": "OSMVDhyhP3bJXKgM0fQe7njbubktC13FVZ_Jat5vsIBxTVx4Dd6K2qA0xJUhwuKx4EI_KRaYi_PtL-YhI4u8Dg"
 }
